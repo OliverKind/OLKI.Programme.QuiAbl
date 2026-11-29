@@ -1,4 +1,4 @@
-;NSIS Installer for QuiAbl 3.4.0.42
+;NSIS Installer for QuiAbl 3.4.1.43
 ;Using Modern Interface, Setup-Options, etc.
 ;Written by Oliver Kind
 
@@ -21,7 +21,7 @@
 ;Defining
 
   !define AppName          'QuiAbl'
-  !define Version          '3.4.0.42'
+  !define Version          '3.4.1.43'
   !define Company          'OLKI-Software'
   !define Comments         'Ein Programm um Quittungen und Rechnungen zu ordnen'
   !define Copyright        '2025 - Oliver Kind'
