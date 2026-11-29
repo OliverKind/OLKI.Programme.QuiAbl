@@ -113,7 +113,7 @@
             this.lblCompany = new System.Windows.Forms.Label();
             this.txtTitle = new System.Windows.Forms.TextBox();
             this.lblTitle = new System.Windows.Forms.Label();
-            this.cboCompany = new System.Windows.Forms.ComboBox();
+            this.cboCompany = new OLKI.Toolbox.Widgets.ExtComboBox();
             this.txtOrgFileLocation = new System.Windows.Forms.TextBox();
             this.lblDate = new System.Windows.Forms.Label();
             this.btnAccept = new System.Windows.Forms.Button();
@@ -1273,7 +1273,7 @@
         private System.Windows.Forms.TextBox txtTitle;
         private System.Windows.Forms.Label lblTitle;
         private OLKI.Toolbox.Widgets.PictrueBoxCrop picFilePreview;
-        private System.Windows.Forms.ComboBox cboCompany;
+        private OLKI.Toolbox.Widgets.ExtComboBox cboCompany;
         private System.Windows.Forms.TextBox txtOrgFileLocation;
         private System.Windows.Forms.Label lblDate;
         private System.Windows.Forms.Button btnFileRemove;
